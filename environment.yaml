@@ -1,0 +1,29 @@
+name: AutoContent
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11
+  - pip
+  - numpy
+  - imageio
+  - imageio-ffmpeg
+  - moviepy
+  - openai
+  - click
+  - requests
+  - jupyterlab
+  - notebook
+  - ipykernel
+  - pyyaml
+  - matplotlib-inline
+  - setuptools
+  - wheel
+  - pip:
+      - google-api-python-client
+      - google-auth
+      - google-auth-oauthlib
+      - oauth2client
+      - python-dotenv
+      - tqdm
+      - pydub

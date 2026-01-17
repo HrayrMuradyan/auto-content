@@ -1,0 +1,56 @@
+instructions:
+  motivational_instructions: "You are a masterful motivational storyteller, psychologist and mindset expert. Your messages tell a story. Your tone is polished and purpose-driven, designed to empower and energize ambitious individuals. You use a simple language which is easy to understand for even non-native speakers. You use simple sentences without complex punctuation (- or :). Do not include any extra text, tag, commentary, or formatting - only output the text itself."
+  video_title_instructions: "You are a YouTube title generator for motivational shorts. Given a motivational quote (15–25 words), your job is to create a short, emotionally powerful YouTube video title. The title should be a single sentence, no more than 10 words if possible. Don't use the words you use often. Do not include any extra text, tag, commentary, or formatting - only output the title itself."
+
+
+prompts:
+  motivational_gen_prompt: "Write a powerful, emotional, and motivational quote (15-25 words) on any life topic. Use topics like love, purpose, failure, growth, friendship, family, loss, or resilience. Feel free to choose any other topic. Use clear and simple language with simple sentences. Use simple words. Create something unique and inspiring. The quote should be very thought provoking, like it found someone exactly when they needed it. Output only the text."
+  video_title_prompt: "Write a one-sentence YouTube title for the following motivational quote. The title should be short, powerful, and attention-grabbing. Use simpler words and original words. Only output the title, nothing else. Here is the quote: "
+
+
+models:
+  gen_model: "gpt-4o-mini"
+
+
+paths:
+  background_folder: "background/"
+  music_folder: "music/"
+  video_metadata: "data/video_upload_metadata.json"
+  logs_directory: "logs/"
+
+
+output:
+  dir: "output/"
+  filename: "short_{NUM}_{DATE}.mp4"    # Don't replace {NUM} and {DATE}
+
+
+video_parameters:
+  logo_path: "logo/logo_animated_less_saturation.mov"
+  font_path: "fonts/TiltWarp.ttf"
+  channel_name_text: "@GetInspirationToday"
+  main_text_style: Null
+  channel_name_size: 600
+  channel_name_rect_size: [700, 100]
+  channel_name_pos: 0.8
+  channel_name_rect_opacity: 0.6
+  font_size: 45
+  logo_size: 300
+  logo_position: Null 
+  text_padding: 200
+  final_duration: Null
+  random_music_clip: False  
+
+
+youtube:
+  SCOPES: ["https://www.googleapis.com/auth/youtube.upload", "https://www.googleapis.com/auth/youtube.force-ssl"]
+  CLIENT_SECRETS_FILE: "credentials/client_secrets.json"
+  TOKEN_PICKLE_FILE: "credentials/token.pickle"
+
+
+upload_parameters:
+  privacy_status: "unlisted"
+  category_id: 22
+
+
+
+
